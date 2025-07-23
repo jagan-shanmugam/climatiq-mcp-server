@@ -3,16 +3,15 @@
 
 A Model Context Protocol (MCP) server for accessing the Climatiq API to calculate carbon emissions. This allows AI assistants to perform real-time carbon calculations and provide climate impact insights.
 
-## Demo
+<a href="https://glama.ai/mcp/servers/@jagan-shanmugam/climatiq-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@jagan-shanmugam/climatiq-mcp-server/badge" alt="Climatiq Server MCP server" />
+</a>
 
+## Demo
 
 https://github.com/user-attachments/assets/c253d6d1-ccf6-4c14-965e-6023ba2a0296
 
-
-
 https://github.com/user-attachments/assets/d61c1181-acf6-4d9f-9a48-537fc64ac4c3
-
-
 
 ## Features
 
@@ -212,7 +211,6 @@ The Climatiq MCP server supports multiple calculation methods:
 2. Verify the API key is active in your Climatiq dashboard
 3. Use `examples/simple_test.py` to check if your API key works correctly
 
-
 ## Advanced Usage
 
 For detailed documentation on using specific tools and advanced features, see the [docs/README.md](docs/README.md) file.
@@ -222,7 +220,6 @@ For detailed documentation on using specific tools and advanced features, see th
 Climatiq provides a powerful API for carbon intelligence, allowing you to calculate emissions from electricity usage, transportation, procurement, and more. This MCP server makes those capabilities accessible to AI assistants through the Model Context Protocol.
 
 For more information about Climatiq, visit [climatiq.io](https://www.climatiq.io/).
-
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
