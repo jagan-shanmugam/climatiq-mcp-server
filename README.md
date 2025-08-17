@@ -1,6 +1,8 @@
 # Climatiq MCP Server
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)&ensp;
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/jagan-shanmugam/climatiq-mcp-server)](https://archestra.ai/mcp-catalog/jagan-shanmugam__climatiq-mcp-server)
+
 A Model Context Protocol (MCP) server for accessing the Climatiq API to calculate carbon emissions. This allows AI assistants to perform real-time carbon calculations and provide climate impact insights.
 
 ## Demo
